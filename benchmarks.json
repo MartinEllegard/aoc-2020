@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "solutions": {
+    "day-01-go-v1": {
+      "benched_at": "2026-11-04T18:32:56+00:00",
+      "commit": "7b3e4ba",
+      "parts": [
+        {
+          "iterations": 76791,
+          "ns": {
+            "max": 457558,
+            "mean": 12920.44546887005,
+            "median": 11942,
+            "min": 10530,
+            "p99": 41749,
+            "stddev": 5933.502848069202
+          },
+          "part": 1,
+          "rss_baseline_bytes": 6078464,
+          "rss_delta_bytes": 6443008,
+          "rss_peak_bytes": 12521472,
+          "wall": {
+            "max_s": 0.0015602620000000002,
+            "mean_s": 0.000982697763872013,
+            "median_s": 0.000972897,
+            "min_s": 0.0007544730000000001,
+            "runs": 2469,
+            "stddev_s": 9.766493193527922e-05
+          },
+          "warmup": 100
+        },
+        {
+          "iterations": 99900,
+          "ns": {
+            "max": 495621,
+            "mean": 7390.414084084084,
+            "median": 6742.0,
+            "min": 6332,
+            "p99": 15881,
+            "stddev": 4447.868999610928
+          },
+          "part": 2,
+          "rss_baseline_bytes": 6144000,
+          "rss_delta_bytes": 6131712,
+          "rss_peak_bytes": 12275712,
+          "wall": {
+            "max_s": 0.001568317,
+            "mean_s": 0.0009825093695198296,
+            "median_s": 0.0009726470000000001,
+            "min_s": 0.00077422,
+            "runs": 2395,
+            "stddev_s": 9.574813875342966e-05
+          },
+          "warmup": 100
+        }
+      ],
+      "settings": {
+        "max_iterations": 100000,
+        "min_iterations": 10,
+        "time": 1.0
+      },
+      "system": {
+        "cpu": "AMD Ryzen 9 3900X 12-Core Processor",
+        "os": "Linux 7.3.0-4-cachyos (x86_64)"
+      }
+    },
+    "day-01-rust-v1": {
+      "benched_at": "2026-11-04T18:33:04+00:00",
+      "commit": "7b3e4ba",
+      "parts": [
+        {
+          "iterations": 99900,
+          "ns": {
+            "max": 57579,
+            "mean": 6946.211531531531,
+            "median": 6893.0,
+            "min": 6492,
+            "p99": 8516,
+            "stddev": 423.4280558853566
+          },
+          "part": 1,
+          "rss_baseline_bytes": 3399680,
+          "rss_delta_bytes": -40960,
+          "rss_peak_bytes": 3358720,
+          "wall": {
+            "max_s": 0.000861235,
+            "mean_s": 0.0005368876466584141,
+            "median_s": 0.0005304825,
+            "min_s": 0.000483298,
+            "runs": 4848,
+            "stddev_s": 3.474916381826836e-05
+          },
+          "warmup": 100
+        },
+        {
+          "iterations": 99900,
+          "ns": {
+            "max": 55425,
+            "mean": 6305.332402402402,
+            "median": 6262.0,
+            "min": 6201,
+            "p99": 7765,
+            "stddev": 463.85901643509493
+          },
+          "part": 2,
+          "rss_baseline_bytes": 3366912,
+          "rss_delta_bytes": -4096,
+          "rss_peak_bytes": 3362816,
+          "wall": {
+            "max_s": 0.00124777,
+            "mean_s": 0.0005238879462455559,
+            "median_s": 0.000517502,
+            "min_s": 0.000480562,
+            "runs": 4781,
+            "stddev_s": 3.479968524502722e-05
+          },
+          "warmup": 100
+        }
+      ],
+      "settings": {
+        "max_iterations": 100000,
+        "min_iterations": 10,
+        "time": 1.0
+      },
+      "system": {
+        "cpu": "AMD Ryzen 9 3900X 12-Core Processor",
+        "os": "Linux 7.3.0-4-cachyos (x86_64)"
+      }
+    }
+  }
+}
